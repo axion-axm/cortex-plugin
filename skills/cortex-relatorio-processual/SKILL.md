@@ -20,7 +20,13 @@ Siga as etapas na ordem. A Etapa 1 é sempre um questionário curto, o mesmo for
 - Sem evidência suficiente, diga o que faltou e o que foi tentado.
 - Para saber do andamento, use o índice do tribunal (`cortex_tribunal_indice`), que traz o link das peças. Se ele não
   estiver disponível ou negar, use `cortex_movimentacoes` e diga que veio do acervo.
-- Havendo subagentes, distribua entre eles as partes independentes do trabalho (no tribunal, um por processo).
+- Consulta simples (situação, partes, andamentos): faça todas as leituras juntas e responda; abrir peça, só a pedido.
+- Análise de autos: se houver relatório pronto, parta dele e confira o que veio depois, inclusive em recuperação
+  judicial, embargos e recursos ligados. Abra só o que sustenta a resposta, até 12 peças ou páginas por processo. O
+  que puder mudar prazo, valor ou conclusão e não foi conferido fica inconclusivo: diga o que falta.
+- Trabalho demorado (análise, relatório, parecer, minuta, pesquisa): havendo subagentes, é obrigatório usá-los, um por
+  processo ou frente independente, disparados juntos, com estas regras e resposta de até 400 palavras, com peça e
+  página.
 
 ## Como conduzir o questionário da Etapa 1
 
